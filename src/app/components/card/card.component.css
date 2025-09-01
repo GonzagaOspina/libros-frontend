@@ -1,0 +1,78 @@
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 16px;
+    margin: 12px;
+    max-width: 320px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  }
+  
+  .card-header {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  .card-body {
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
+  .card-footer {
+    margin-top: 12px;
+    text-align: right;
+  }
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  }
+  
+  .card-header {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #2c3e50;
+  }
+  
+  .card-body {
+    flex: 1;
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  .card-footer {
+    text-align: right;
+  }
+  
+  .card-footer button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .card-footer button:hover {
+    background-color: #2980b9;
+  }
+  

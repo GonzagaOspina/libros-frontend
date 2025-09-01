@@ -1,0 +1,27 @@
+<div class="comentarios-container">
+    <h3>Comentarios</h3>
+  
+  <!-- Nuevo comentario -->
+  <div class="nuevo-comentario">
+    <h2>Comentarios del libro</h2>
+
+<div *ngIf="comentarios.length === 0">
+  <p>No hay comentarios todavía. ¡Sé el primero en comentar!</p>
+</div>
+
+<ul>
+  <li *ngFor="let comentario of comentarios">
+    <strong>{{ comentario.fecha | date:'short' }}:</strong>
+    {{ comentario.contenido }}
+  </li>
+</ul>
+
+<hr>
+
+<h3>Agregar comentario</h3>
+<textarea [(ngModel)]="nuevoComentario" rows="3" placeholder="Escribe tu comentario..."></textarea>
+<br>
+<button type="button" (click)="agregarComentario()">Enviar</button>
+
+  </div>
+  

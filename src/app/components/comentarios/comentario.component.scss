@@ -1,0 +1,33 @@
+.comentarios-container {
+    margin-top: 20px;
+  }
+  
+  .nuevo-comentario textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 6px;
+  }
+  
+  .lista-comentarios {
+    margin-top: 12px;
+  }
+  
+  .comentario-card {
+    background: #fff;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .comentario-card p {
+    margin: 0 0 4px 0;
+  }
+  
+  .comentario-card small {
+    color: #666;
+    font-size: 0.85rem;
+  }
+  

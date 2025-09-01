@@ -1,0 +1,20 @@
+<div class="books-grid">
+  <app-card *ngFor="let libro of librosFiltrados">
+    <div card-header>{{ libro.titulo }}</div>
+
+    <div card-body>
+      <p><strong>Autor:</strong> {{ libro.autor }}</p>
+      <p><strong>Categoría:</strong> {{ libro.categoria }}</p>
+      <p><strong>Precio:</strong> ${{ libro.precio }}</p>
+    </div>
+    <div card-footer>
+      <a
+        [routerLink]="['/libros', libro.id ?? libro._id]"
+        class="btn-comprar"
+        [class.disabled]="!libro.stock || libro.stock === 0">
+        Ver detalles
+      </a>
+    </div>
+    
+  </app-card>
+</div>

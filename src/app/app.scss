@@ -1,0 +1,34 @@
+:root{
+    --primary: #f39c12;
+    --primary-hover: #d35400;
+  }
+  
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s ease, transform .05s ease-in-out;
+    text-decoration: none;
+  }
+  
+  .btn:active { transform: translateY(1px); }
+  
+  .btn-primary{
+    background: var(--primary);
+    color: #fff;
+  }
+  .btn-primary:hover{ background: var(--primary-hover); }
+  
+  .btn-disabled,
+  .btn:disabled{
+    background: #ccc !important;
+    cursor: not-allowed;
+  }
+  
+  

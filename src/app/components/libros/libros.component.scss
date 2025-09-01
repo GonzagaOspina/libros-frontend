@@ -1,0 +1,102 @@
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    padding: 16px;
+  }
+  :root{
+    --primary: #f39c12;
+    --primary-hover: #d35400;
+  }
+  
+  .detalle-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  }
+  
+  .detalle-imagen {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .detalle-imagen img {
+    max-width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .detalle-info {
+    flex: 2 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .detalle-titulo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  .detalle-autor, .detalle-categoria, .detalle-anio {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .detalle-precio {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #e67e22;
+    margin: 10px 0;
+  }
+  
+  .detalle-stock {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  .detalle-stock.disponible {
+    color: #27ae60;
+  }
+  .detalle-stock.agotado {
+    color: #c0392b;
+  }
+  
+  .btn-comprar {
+    background: #f39c12;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .btn-comprar:hover {
+    background: #d35400;
+  }
+  
+  .btn-comprar:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .volver {
+    margin-top: 20px;
+  }
+  .volver a {
+    text-decoration: none;
+    color: #3498db;
+  }
+  .volver a:hover {
+    text-decoration: underline;
+  }
+  

@@ -1,0 +1,21 @@
+<div class="header">
+    <h1 class="logo">📚 MyBookStore</h1>
+    <input type="text" placeholder="Buscar libros..." class="search-box" />
+  </div>
+  
+  <h2 class="section-title">Libros disponibles</h2>
+  
+  <div class="books-grid">
+    <div class="book-card" *ngFor="let libro of libros">
+      <div class="book-image">📘</div>
+      <h3 class="book-title">{{ libro.titulo }}</h3>
+      <p class="book-author">Autor: {{ libro.autor }}</p>
+      <p class="book-category">Categoría: {{ libro.categoria }}</p>
+      <p class="book-price">$ {{ libro.precio }}</p>
+      <button class="add-btn">Agregar al carrito</button>
+      
+    </div>
+    
+  </div>
+
+  
